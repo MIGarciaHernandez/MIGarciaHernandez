@@ -8,32 +8,22 @@
 
 
 ## About me
-PhD in Physics | AI Professor | Quantum Programming  
-
-I am a researcher and professor working at the intersection of **Artificial Intelligence and Quantum Algorithms**, with a strong background in physics, engineering, and advanced computational methods.
-
----
-
-## Current work
-- 👩‍🏫 Professor of Artificial Intelligence  
-- 🔬 Research in Quantum Computing & AI  
- 
+PhD in Physics | Physics of Materials and Teorethical Physics
 
 ---
 
 ## Research interests
+- Theoretical Physics  
+- Physics of Materials  
 - Quantum Computing  
-- Quantum Machine Learning  
-- Photonic Quantum Systems  
-- High Energy Physics  
+- Quantum Machine Learning
 - AI for scientific applications
-- Physics of Materials 
 
 ---
 
 ## Background
 - PhD in Physics, UPM
-- PhD in Quantum programming (on going), UCM
+- PhD in Physics of Materials Quantum programming (on going), UCM
 - MSc in Artificial Intelligence, UCM 
 - MSc in Physics, UCM and Lund University (Sweden)
 - BSc in Physics, UCM
@@ -41,7 +31,7 @@ I am a researcher and professor working at the intersection of **Artificial Inte
 ---
 
 ## Contact
-- 📍 Sweden  
+- 📍 Madrid  
 - 🏫 Universidad Politécnica de Madrid  
 
 
@@ -59,7 +49,7 @@ I am a researcher and professor working at the intersection of **Artificial Inte
 ---
 
 ## ⚡ Fun fact
-I combine **AI + Quantum Physics** to explore the future of computation.
+I combine **AI + Quantum Physics** to explore the future materials.
 
 
 
