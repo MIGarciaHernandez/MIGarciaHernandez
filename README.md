@@ -8,7 +8,7 @@
 
 
 ## About me
-PhD in Physics | Physics of Materials and Teorethical Physics
+PhD in Physics | I am a Physicist of Materials and Teorethical Physicist
 
 ---
 
