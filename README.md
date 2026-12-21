@@ -42,7 +42,18 @@ PhD in Physics | I am a Physicist of Materials and Teorethical Physicist
 
 ## 🔗 Links
 
+<!--
+---
+
+## 🔗 Links
+
+- 📚 Publications: [Google Scholar](https://scholar.google.com/citations?user=HsHA784AAAAJ&hl=sv)
+
 - 📚 Publications: [[link to Google Scholar]](https://scholar.google.com/citations?user=HsHA784AAAAJ&hl=sv)
+
+---
+-->
+
 
 ---
 
