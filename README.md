@@ -15,15 +15,13 @@ PhD in Physics | Physics of Materials and Teorethical Physics
 ## Research interests
 - Theoretical Physics  
 - Physics of Materials  
-- Quantum Computing  
-- Quantum Machine Learning
-- AI for scientific applications
+
 
 ---
 
 ## Background
 - PhD in Physics, UPM
-- PhD in Physics of Materials Quantum programming (on going), UCM
+- PhD in Physics of Quantum Materials (on going), UCM
 - MSc in Artificial Intelligence, UCM 
 - MSc in Physics, UCM and Lund University (Sweden)
 - BSc in Physics, UCM
