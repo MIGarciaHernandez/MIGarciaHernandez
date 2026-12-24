@@ -20,7 +20,7 @@ PhD in Physics | I am a Physicist of Materials and Teorethical Physicist
 ---
 
 ## Background
-- PhD in Physics, classical materials. UPM
+- PhD in Physics, Classical materials. UPM
 - PhD in Physics of Quantum Materials (on going), UCM
 - MSc in Artificial Intelligence, UCM 
 - MSc in Physics, UCM and Lund University (Sweden)
