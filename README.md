@@ -57,8 +57,7 @@ PhD in Physics | I am a Physicist of Materials and Teorethical Physicist
 
 ---
 
-## ⚡ Fun fact
-I combine **AI + Quantum Physics** to explore the future materials.
+
 
 
 
